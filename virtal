@@ -7,7 +7,7 @@ local banner = {
 "                                                          ╚═══╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚══════╝   ╚═════╝╚══════╝╚═╝╚══════╝╚═╝  ╚═══╝   ╚═╝",
 "                                                                                  ★  P U R P L E  E D I T I O N  ★",
 "                                                                         Owners: Viq & Xiq  |  Devs: Virtal Client Team  | loader",
-"                                                             Discord: https://discord.gg/2TbMGfqsPv" and VirtScate: https://discord.gg/tkq2buv2zw,
+"                                                             Discord: https://discord.gg/2TbMGfqsPv & VirtScate: https://discord.gg/tkq2buv2zw",
 }
 
 for _, line in ipairs(banner) do
